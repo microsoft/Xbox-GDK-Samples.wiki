@@ -4,7 +4,7 @@
 * Xbox Series X\|S
 
 # For Development
-* Visual Studio 2017 15.9
+* Visual Studio 2017 (15.9)
 * Visual Studio 2019
 * clang/LLVM v11
 
