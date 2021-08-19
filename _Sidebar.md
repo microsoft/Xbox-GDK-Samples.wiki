@@ -1,7 +1,7 @@
 # For Use
 * Windows 10
-* Xbox One
 * Xbox Series X\|S
+* Xbox One
 
 # For Development
 * Visual Studio 2017 (15.9)
