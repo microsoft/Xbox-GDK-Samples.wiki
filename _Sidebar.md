@@ -6,7 +6,7 @@
 # For Development
 * Visual Studio 2017 (15.9)
 * Visual Studio 2019
-* clang/LLVM v11
+* clang/LLVM v11, v12
 
 # Related Projects
 
