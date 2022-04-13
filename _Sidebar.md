@@ -1,12 +1,14 @@
 # For Use
+* Windows 11
 * Windows 10
 * Xbox Series X\|S
 * Xbox One
 
 # For Development
 * Visual Studio 2017 (15.9)
-* Visual Studio 2019
-* clang/LLVM v11, v12
+* Visual Studio 2019 (16.7 or later)
+* Visual Studio 2022
+* clang/LLVM v11, v12, v13
 
 # Related Projects
 
