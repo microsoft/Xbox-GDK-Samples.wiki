@@ -5,10 +5,9 @@
 * Xbox One
 
 # For Development
-* Visual Studio 2017 (15.9)
-* Visual Studio 2019 (16.7 or later)
-* Visual Studio 2022
-* clang/LLVM v11, v12, v13
+* Visual Studio 2019 (16.11)
+* Visual Studio 2022 (17.6 or later)
+* clang/LLVM v12 - v19
 
 # Related Projects
 
